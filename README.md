@@ -4,6 +4,10 @@
 
 **開始玩：https://fanntone.github.io/capsule-legion/**
 
+**Play in English: https://fanntone.github.io/capsule-legion/?lang=en**
+
+中文與英文都有，標題畫面右上角可以切換。A turn-based hex-map strategy game with one-on-one duels: capture bases, build units, and fight from the ground up into space.
+
 建議用電腦的 Chrome 或 Edge 開。檔案約 27 MB，第一次載入要等一下。進度存在自己的瀏覽器裡。
 
 這裡只放打包好的遊戲，不含原始碼。
