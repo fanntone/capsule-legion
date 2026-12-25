@@ -8,9 +8,15 @@
 
 中文與英文都有，標題畫面右上角可以切換。A turn-based hex-map strategy game with one-on-one duels: capture bases, build units, and fight from the ground up into space.
 
-建議用電腦的 Chrome 或 Edge 開。檔案約 27 MB，第一次載入要等一下。進度存在自己的瀏覽器裡。
+建議用電腦的 Chrome 或 Edge 開。檔案約 20 MB，第一次載入要等一下。進度存在自己的瀏覽器裡。
 
 這裡只放打包好的遊戲，不含原始碼。
+
+## 隱私 Privacy
+
+線上版用 Google Analytics 記錄匿名的遊玩狀況（玩了哪一關、輸贏、打到第幾回合），只用來改進遊戲，不做廣告追蹤。歐洲玩家同意之後才會開始記錄。隨時可以在「設定 → 匿名遊玩統計」關掉。
+
+The online version uses Google Analytics to record anonymous play stats (which stage you play, wins and losses, how many turns you last). We only use them to improve the game, never for ad tracking. In Europe, nothing is recorded until you agree. You can turn it off any time in Settings → Anonymous play stats.
 
 ## 素材與程式庫
 
